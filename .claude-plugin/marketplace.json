@@ -1,0 +1,12 @@
+{
+  "name": "visecoach-plugins",
+  "description": "Plugin Claude dari Visecoach untuk para coach",
+  "owner": { "name": "Visecoach" },
+  "plugins": [
+    {
+      "name": "visecoach-marketing-planner",
+      "source": "./plugins/visecoach-marketing-planner",
+      "description": "Analisis Product, Profile, Price, Promotion dan 30-Day Marketing Plan untuk produk coach di Visecoach"
+    }
+  ]
+}
