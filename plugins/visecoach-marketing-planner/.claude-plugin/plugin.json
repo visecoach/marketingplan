@@ -1,0 +1,8 @@
+{
+  "name": "visecoach-marketing-planner",
+  "version": "0.1.0",
+  "description": "Membantu coach Visecoach menganalisis Product, Profile, Price, dan Promotion produknya, lalu menyusun 30-Day Marketing Plan.",
+  "author": { "name": "Visecoach" },
+  "homepage": "https://visecoach.com",
+  "keywords": ["visecoach", "coaching", "marketing plan", "4P", "coach marketing"]
+}
